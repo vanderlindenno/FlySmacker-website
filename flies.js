@@ -2,7 +2,7 @@
 (function () {
   var hero = document.getElementById('hero'), dare = document.getElementById('dare');
   var kinds = ['housefly', 'bluebottle', 'greenbottle'];
-  var lines = ['One down.', 'Two. They saw that.', 'Three. You are good at this.', 'Four. Now imagine 41.', 'Five! Save some for the game.'];
+  var lines = dare.dataset.lines.split('|');
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var flies = [], squashed = 0, seen = true, last = 0;
 
@@ -29,7 +29,7 @@
     var f = { el: document.createElement('div') };
     f.el.className = 'fly';
     f.el.setAttribute('aria-hidden', 'true');
-    f.el.style.backgroundImage = 'url(img/walk-' + kinds[i % 3] + '.webp)';
+    f.el.style.backgroundImage = 'url(/img/walk-' + kinds[i % 3] + '.webp)';
     f.kind = i % 3;
     hero.appendChild(f.el);
     f.el.addEventListener('pointerdown', function (e) { e.preventDefault(); squash(f); });
@@ -40,14 +40,14 @@
     if (f.dead) return;
     f.dead = true; f.el.style.display = 'none';
     var s = new Image();
-    s.className = 'splat'; s.alt = ''; s.src = 'img/splat-' + (f.kind + 1) + '.webp';
+    s.className = 'splat'; s.alt = ''; s.src = '/img/splat-' + (f.kind + 1) + '.webp';
     hero.appendChild(s);
     s.style.left = f.x - s.offsetWidth / 2 + 'px'; s.style.top = f.y - s.offsetHeight / 2 + 'px';
     s.style.rotate = rnd(0, 360) + 'deg';
     setTimeout(function () { s.remove(); }, 4000);
     if (navigator.vibrate) navigator.vibrate(25);
     squashed++;
-    dare.textContent = lines[squashed - 1] || squashed + ' flies. You need the game.';
+    dare.textContent = lines[squashed - 1] || dare.dataset.more.replace('{n}', squashed);
     setTimeout(function () { f.dead = false; f.el.style.display = ''; place(f, calm); draw(f); }, rnd(1500, 3500));
   }
 

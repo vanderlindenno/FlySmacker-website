@@ -182,3 +182,34 @@ summary {
     align-self: center;
   }
 }
+
+/* languages */
+.langs {
+  max-width: 720px;
+  margin: 0 auto 20px;
+}
+
+.langs nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 2px 14px;
+  margin-top: 8px;
+}
+
+.langs a {
+  color: #fff3e2;
+  text-decoration: none;
+  padding: 8px 4px;
+}
+
+.langs a[aria-current] {
+  color: #ffe100;
+  font-weight: 700;
+}
+
+.lang-tip {
+  margin-left: auto;
+  font-size: 1rem;
+  background: #140a04;
+  color: #ffe100;
+}

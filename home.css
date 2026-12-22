@@ -146,6 +146,7 @@ h1 { font-size: clamp(3.5rem, 9.4vw, 7.2rem); line-height: .95; transform: rotat
 .modes { padding-top: 48px; padding-bottom: 72px; }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
 .grid article { position: relative; background: var(--brown); border-radius: 20px; padding: 26px 24px 22px; }
+.grid h3 { padding-right: 4.6rem; }
 .grid p { margin: 8px 0 0; color: #e8d5bf; }
 .grid .is-pro { background: linear-gradient(120deg, #7a2a00, #b84a00); }
 .grid .is-pro p { color: #ffe9cf; }
@@ -172,7 +173,7 @@ footer { max-width: 1120px; margin: 0 auto; padding: 0 20px 36px; color: #c4a88a
   .hero::before { background: radial-gradient(ellipse 110% 46% at 40% 30%, rgba(255, 226, 0, .95), rgba(255, 200, 0, .5) 60%, transparent 100%); }
   .hero-in { grid-template-columns: 1fr; gap: 0; }
   .hero-copy { padding: 18px 0 10px; }
-  h1 { font-size: clamp(3.4rem, 18.5vw, 6rem); }
+  h1 { font-size: calc(clamp(3.4rem, 18.5vw, 6rem) * var(--fit, 1)); }
   .lead { margin: 22px 0; }
   .hero .btn { display: none; }
   .hero-phone { width: 250px; margin: 14px auto -190px; }
@@ -193,3 +194,17 @@ footer { max-width: 1120px; margin: 0 auto; padding: 0 20px 36px; color: #c4a88a
   .splat { animation: none; }
   .btn { transition: none; }
 }
+
+/* languages */
+.langs { max-width: 1120px; margin: 0 auto 22px; padding: 0 20px; }
+.langs summary { cursor: pointer; display: inline-block; font-weight: 700; padding: 10px 16px; border-radius: 12px; background: var(--brown); }
+.langs nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 2px 14px; margin-top: 12px; }
+.langs a { color: var(--cream); text-decoration: none; padding: 9px 4px; }
+.langs a:hover { color: var(--yellow); }
+.langs a[aria-current] { color: var(--yellow); font-weight: 700; }
+.bar-links { display: flex; gap: 20px; align-items: center; }
+.bar-lang { padding: 8px 12px; border-radius: 10px; background: var(--ink); }
+.bar a.bar-lang { color: var(--yellow); }
+.bar-links a { white-space: nowrap; }
+@media (max-width: 480px) { .bar:has(.bar-lang) .brand { font-size: 0; gap: 0; } }
+@media (max-width: 340px) { .grid h3 { padding-right: 6.4rem; } }
