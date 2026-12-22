@@ -87,6 +87,10 @@ h1 { font-size: clamp(3.5rem, 9.4vw, 7.2rem); line-height: .95; transform: rotat
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: scale(.96); }
 
+.follow { position: relative; z-index: 4; font-weight: 700; margin: 18px 0 0; pointer-events: none; }
+.follow a { pointer-events: auto; color: var(--ink); display: inline-block; padding: 8px 6px; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+@media (max-width: 420px) { .follow { font-size: .9rem; } .follow a { padding: 8px 3px; } }
+
 .dare { font-weight: 800; font-size: 1.15rem; margin: 26px 0 0; min-height: 1.6em; }
 
 .hero-phone {
