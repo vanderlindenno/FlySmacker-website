@@ -4,39 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FlySmacker – realistic fly swatting game for Android | Nordic Appworks</title>
-  <meta name="description" content="FlySmacker: squash realistic 3D flies before they get away. Fast, gross and very satisfying. No ads.">
+  <meta name="description" content="FlySmacker: squash realistic 3D flies before they get away. Four games, five levels, world leaderboards. No ads.">
+  <meta name="theme-color" content="#ff9a00">
+  <link rel="canonical" href="https://flysmacker.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flysmacker.app/">
+  <meta property="og:title" content="FlySmacker – Squash them. Fast.">
+  <meta property="og:description" content="Realistic flies on your screen. Squash them before they get away. No ads.">
+  <meta property="og:image" content="https://flysmacker.app/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FlySmacker on two phones, with flies around it">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css?v=3">
 </head>
 <body>
-<main>
-  <header>
-    <img src="img/icon.png" alt="FlySmacker icon">
-    <a href="./">FlySmacker</a>
-  </header>
 
-  <div class="hero">
-    <video autoplay muted loop playsinline poster="img/flies-poster.png">
-      <source src="img/flies-hero.mp4" type="video/mp4">
-    </video>
+<header class="hero" id="hero">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="44" height="44">FlySmacker</a>
+    <a class="bar-link" href="guide.html">How to play</a>
+  </nav>
+
+  <div class="hero-in wrap">
     <div class="hero-copy">
-      <span class="hero-title">FlySmacker</span>
-      <span class="hero-tagline">Squash them. Fast.</span>
+      <h1>Squash them.<br>Fast.</h1>
+      <p class="lead">Real-looking flies crawl over your screen. You have one finger and no mercy.</p>
+      <div class="cta">
+        <span class="soon">Coming soon to Google&nbsp;Play</span>
+        <a class="btn" href="guide.html">How to play</a>
+      </div>
+      <p class="dare" id="dare" role="status" hidden>Go on. Tap a fly.</p>
     </div>
+    <img class="hero-phone" src="img/phone-swarm.webp" width="480" height="1000" alt="The game on a phone: a wooden table full of flies" fetchpriority="high">
   </div>
+</header>
 
-  <h1>Squash them. Fast.</h1>
-  <p>Flies walk and fly onto your screen, and they look real. Squash them with your finger before they escape. Every bug is modelled and rendered in 3D, with walking legs, buzzing wings and nervous behaviour.</p>
+<main>
+  <section class="shots" aria-labelledby="look">
+    <h2 id="look">Gross. Quick. Hard to put down.</h2>
+    <div class="reel" tabindex="0" role="region" aria-label="Pictures of the game, scroll sideways">
+      <img src="img/shot-survive-the-swarm.webp" width="540" height="960" alt="Survive the swarm: a full table means game over" loading="lazy">
+      <img src="img/shot-pick-your-mode.webp" width="540" height="960" alt="Pick your mode: the menu with four games and five levels" loading="lazy">
+      <img src="img/shot-beat-your-high-score.webp" width="540" height="960" alt="Beat your high score: 41 flies, a new record" loading="lazy">
+      <img src="img/shot-climb-the-leaderboards.webp" width="540" height="960" alt="Climb the leaderboards: world, this week and friends" loading="lazy">
+      <img src="img/shot-no-real-flies-harmed.webp" width="540" height="960" alt="No real flies were harmed: a fly relaxing in a deck chair" loading="lazy">
+    </div>
+  </section>
 
-  <div class="card">
-    <strong>Free:</strong> 60 seconds and Sprint 30, house flies and blue bottles, share your score.<br>
-    <strong>Pro (one-time purchase):</strong> Flypocalypse survival, Zen mode and five more bugs.<br>
-    No ads. No subscription. Works offline.
-  </div>
+  <section class="wrap facts" aria-label="What is in the game">
+    <div><b>5</b><h3>levels</h3><p>From Sleepy to Insane. Squash enough flies to open the next one.</p></div>
+    <div><b>7</b><h3>bugs</h3><p>Horse flies take two hits. Wasps hit back.</p></div>
+    <div><b>10</b><h3>at the top</h3><p>Every game has its own top 10. Play for your country or just beat your friends.</p></div>
+    <div><b>0</b><h3>ads</h3><p>None. Ever. It works offline too.</p></div>
+  </section>
 
-  <p>Coming soon to Google Play.</p>
+  <section class="wrap modes" aria-labelledby="games">
+    <h2 id="games">Four ways to make a mess</h2>
+    <div class="grid">
+      <article><span class="tag">Free</span><h3>60 seconds</h3><p>One minute. As many flies as you can. Every miss costs you time.</p></article>
+      <article><span class="tag">Free</span><h3>Sprint 30</h3><p>Thirty flies, one stopwatch. Shave off another second.</p></article>
+      <article class="is-pro"><span class="tag">Pro</span><h3>Flypocalypse</h3><p>Wave after wave. A full table is game over. And do not touch the wasps.</p></article>
+      <article class="is-pro"><span class="tag">Pro</span><h3>Zen</h3><p>No clock, no pressure. Just you and the flies.</p></article>
+    </div>
+    <p class="fine">Pro is a one-time purchase with five more bugs. No subscription. Too gross for you? Switch to less blood in the menu.</p>
+  </section>
+
+  <section class="score">
+    <div class="wrap score-in">
+      <img src="img/phone-score.webp" width="480" height="1000" alt="Result on a phone: you squashed 41 flies, new record" loading="lazy">
+      <div>
+        <h2>41 flies in a minute.<br>Can you beat that?</h2>
+        <p>Turn your score into a picture and dare your friends in the group chat, on TikTok or in your story.</p>
+        <a class="btn dark" href="guide.html#tips">Get better at it</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap good">
+    <div>
+      <h2>No real flies were harmed</h2>
+      <p>Every bug is built and animated in 3D. They walk, buzz, clean their legs and see your finger coming.</p>
+      <a class="btn" href="guide.html">Read the full guide</a>
+    </div>
+    <img src="img/im-good.webp" width="553" height="980" alt="A fly in a deck chair with a cold drink says: I'm good." loading="lazy">
+  </section>
 </main>
 
-<footer>© 2026 Nordic Appworks • <a href="privacy.html">Privacy policy</a></footer>
+<footer>© 2026 Nordic Appworks • <a href="guide.html">How to play</a> • <a href="privacy.html">Privacy policy</a></footer>
+
+<script src="flies.js?v=3" defer></script>
 </body>
 </html>
