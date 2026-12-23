@@ -72,6 +72,7 @@
         <li>Počakaj na <strong>Zdaj!</strong> in zmečkaj vsako muho, ki jo vidiš. Muhe v zraku ne dosežeš: počakaj, da pristane.</li>
       </ol>
       <p>Meri v telo, ne v krila. Zgrešen udarec vzame čas in preplaši muhe okoli prsta.</p>
+      <p>Tapni <strong>?</strong> pri igri za pravila na kratko.</p>
       <p>Potrebuješ odmor? Na vrhu tapni gumb za premor. Vse obmiruje, dokler ne tapneš <strong>Nadaljuj</strong>.</p>
     </div>
     <img src="/img/guide-menu.webp" width="540" height="960" alt="Meni igre FlySmacker s stopnjami, štirimi načini, lestvicami in deljenjem">
@@ -85,7 +86,9 @@
       <p>V eni minuti zmečkaj čim več muh.</p>
       <ul>
         <li>Vsaka muha šteje ena.</li>
+        <li>Zlata muha je hitra, a šteje za 3!</li>
         <li>Zgrešen udarec ti vzame pol sekunde.</li>
+        <li>Pusti pikapolonice pri miru! Vsaka zadeta stane 2 sekundi.</li>
         <li>Prav v tem načinu se odpirajo nove stopnje.</li>
       </ul>
     </div>
@@ -94,6 +97,10 @@
 
   <h3>🏁 Šprint 30</h3>
   <p>Zmečkaj 30 muh čim hitreje. Ura se ustavi v trenutku, ko zadeneš trideseto. Zgrešen udarec tvojemu času doda pol sekunde.</p>
+  <ul>
+    <li>Zlata muha je hitra, a šteje za 3!</li>
+    <li>Pusti pikapolonice pri miru! Vsaka zadeta stane 2 sekundi.</li>
+  </ul>
 
   <h3>🌪️ Flypocalypse <span class="pro">PRO</span></h3>
   <div class="split">
@@ -102,8 +109,9 @@
       <ul>
         <li><strong>Roj</strong> na vrhu kaže, kako polna je miza. Ko doseže omejitev, je igre konec. Omejitev je odvisna od velikosti tvojega zaslona.</li>
         <li>Vsakih 15 sekund se začne nov val: muh je več, hitrejše so in bolj živčne.</li>
+        <li>Od 3. vala naprej je vsak drugi val napad vinskih mušic, os, komarjev ali obadov.</li>
         <li>Zgrešen udarec premakne roj za 3 sekunde naprej.</li>
-        <li>Ne dotikaj se os! Vsak pik stane eno srce, imaš pa samo tri. Ose ne štejejo v roj, zato jih pusti pri miru.</li>
+        <li>Pusti pikapolonice pri miru! Vsaka zadeta stane eno srce. Imaš jih 3.</li>
       </ul>
     </div>
     <img src="/img/guide-flypocalypse.webp" width="540" height="960" loading="lazy" alt="Flypocalypse s števcem roja, valom in tremi srci">
@@ -135,15 +143,17 @@
   <p>Stopnja velja v načinih 60 sekund, Šprint 30 in Flypocalypse.</p>
 
   <h2 id="bugs">🔍 Spoznaj žuželke</h2>
-  <p>V brezplačnih načinih srečaš domače muhe in modre mesarske muhe. V Flypocalypse in Zenu spoznaš vseh sedem vrst.</p>
+  <p>V brezplačnih načinih srečaš domače, modre mesarske in zlate muhe. V Flypocalypse in Zenu se pridruži še pet žuželk. Pikapolonice se pojavijo povsod.</p>
   <ul class="bugs">
     <li><img src="/img/bug-housefly.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Domača muha</strong><br>Klasika. En dotik.</div></li>
     <li><img src="/img/bug-bluebottle.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Modra mesarska muha</strong><br>Večja in malo počasnejša, a te pravočasno opazi.</div></li>
+    <li><img src="/img/bug-goldfly.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Zlata muha</strong><br>Redka, hitra in šteje za tri.</div></li>
+    <li><img src="/img/bug-ladybird.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Pikapolonica</strong><br>Roke stran! Stane te čas, v Flypocalypse pa srce. Tiste z 2 ali 22 pikami srečaš samo s Pro.</div></li>
     <li><img src="/img/bug-greenbottle.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Zelena mesarska muha</strong> <span class="pro">PRO</span><br>Bleščeča, hitra in najbolj živčna od vseh.</div></li>
     <li><img src="/img/bug-fruitfly.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Vinska mušica</strong> <span class="pro">PRO</span><br>Drobcena, s sabo pa pripelje prijateljice.</div></li>
     <li><img src="/img/bug-horsefly.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Obad</strong> <span class="pro">PRO</span><br>Prenese dva udarca. Prvi ga samo omami.</div></li>
     <li><img src="/img/bug-mosquito.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Komar</strong> <span class="pro">PRO</span><br>Počasen, suh in s tistim zvokom, ki ga dobro poznaš.</div></li>
-    <li><img src="/img/bug-wasp.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Osa</strong> <span class="pro">PRO</span><br>Roke stran! V Flypocalypse te stane eno srce.</div></li>
+    <li><img src="/img/bug-wasp.webp" width="80" height="80" loading="lazy" alt=""><div><strong>Osa</strong> <span class="pro">PRO</span><br>Hitra in jezna. Prenese dva udarca.</div></li>
   </ul>
 
   <h2 id="leaderboards">🏆 Lestvice</h2>
@@ -176,11 +186,12 @@
       <tbody>
         <tr><td>60 sekund in Šprint 30</td><td>Da</td><td>Da</td></tr>
         <tr><td>Vseh pet stopenj</td><td>Da</td><td>Da</td></tr>
-        <tr><td>Domače in modre mesarske muhe</td><td>Da</td><td>Da</td></tr>
+        <tr><td>Domače, modre mesarske in zlate muhe</td><td>Da</td><td>Da</td></tr>
         <tr><td>Spletne lestvice in deljenje</td><td>Da</td><td>Da</td></tr>
         <tr><td>Flypocalypse</td><td>–</td><td>Da</td></tr>
         <tr><td>Zen</td><td>–</td><td>Da</td></tr>
         <tr><td>Pet dodatnih žuželk</td><td>–</td><td>Da</td></tr>
+        <tr><td>Pikapolonice z 2 ali 22 pikami</td><td>–</td><td>Da</td></tr>
         <tr><td>Oglasi</td><td>Brez</td><td>Brez</td></tr>
       </tbody>
     </table>
@@ -203,7 +214,7 @@
     <li>Zmečkana muha preplaši sosede. Začni na robu skupine.</li>
     <li>En miren zadetek je boljši od treh udarcev na slepo. Zgrešeni udarci jemljejo čas.</li>
     <li>V Flypocalypse je omamljen obad za trenutek počasnejši. Hitro ga dokončaj.</li>
-    <li>Trije hitri zadetki zapored pokažejo kombo. Dodatnih točk ne prinese, samo dodatno slavo.</li>
+    <li>Pet hitrih zadetkov zapored pokaže kombo. Dodatnih točk ne prinese, samo dodatno slavo.</li>
   </ul>
 
   <h2 id="help">❓ Vprašanja in težave</h2>
