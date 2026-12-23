@@ -110,6 +110,19 @@ h3 {
   border-radius: 14px;
 }
 
+.shots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.shots img {
+  width: min(270px, 100%);
+  height: auto;
+  border-radius: 14px;
+}
+
 .pro {
   background: #ffe100;
   color: #140a04;
