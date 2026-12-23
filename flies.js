@@ -22,14 +22,15 @@
 
   function draw(f) {
     f.el.style.transform = 'translate(' + (f.x - f.size / 2) + 'px,' + (f.y - f.size / 2) + 'px) rotate(' + (f.dir + Math.PI / 2) + 'rad)';
-    f.el.style.backgroundPositionX = (Math.floor(f.step) % 4) * 100 / 3 + '%';
+    f.el.style.backgroundPositionX = (Math.floor(f.step) % 8) * 100 / 7 + '%';
   }
 
   function add(i) {
     var f = { el: document.createElement('div') };
     f.el.className = 'fly';
     f.el.setAttribute('aria-hidden', 'true');
-    f.el.style.backgroundImage = 'url(/img/walk-' + kinds[i % 3] + '.webp)';
+    f.el.style.backgroundImage = 'url(/img/walk8-' + kinds[i % 3] + '.webp)';
+    f.el.style.backgroundSize = '800% 100%';
     f.kind = i % 3;
     hero.appendChild(f.el);
     f.el.addEventListener('pointerdown', function (e) { e.preventDefault(); squash(f); });
@@ -65,7 +66,7 @@
       if (!f.wait) {
         f.dir += f.turn * dt;
         f.x += Math.cos(f.dir) * f.speed * dt; f.y += Math.sin(f.dir) * f.speed * dt;
-        f.step += f.speed * dt / 9;
+        f.step += f.speed * dt / 4.5;
       }
       if (f.x < -f.size * 1.5 || f.x > w + f.size * 1.5 || f.y < -f.size * 1.5 || f.y > h + f.size * 1.5) place(f, false);
       draw(f);
