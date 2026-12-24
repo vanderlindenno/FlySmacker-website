@@ -145,7 +145,7 @@ h1 { font-size: clamp(3.5rem, 9.4vw, 7.2rem); line-height: .95; transform: rotat
 /* games */
 .modes { padding-top: 48px; padding-bottom: 72px; }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
-.grid article { position: relative; background: var(--brown); border-radius: 20px; padding: 26px 24px 22px; }
+.grid article { position: relative; min-width: 0; overflow-wrap: anywhere; background: var(--brown); border-radius: 20px; padding: 26px 24px 22px; }
 .grid h3 { padding-right: 4.6rem; }
 .grid p { margin: 8px 0 0; color: #e8d5bf; }
 .grid .is-pro { background: linear-gradient(120deg, #7a2a00, #b84a00); }
@@ -207,4 +207,13 @@ footer { max-width: 1120px; margin: 0 auto; padding: 0 20px 36px; color: #c4a88a
 .bar a.bar-lang { color: var(--yellow); }
 .bar-links a { white-space: nowrap; }
 @media (max-width: 480px) { .bar:has(.bar-lang) .brand { font-size: 0; gap: 0; } }
-@media (max-width: 340px) { .grid h3 { padding-right: 6.4rem; } }
+@media (max-width: 340px) { .grid { grid-template-columns: minmax(0, 1fr); } .grid h3 { padding-right: 6.4rem; } }
+
+/* what is new */
+.news { padding-top: 48px; text-align: center; }
+.news h2 { color: var(--yellow); }
+.medals { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 26px 0 8px; }
+.medals img { width: 96px; height: 96px; border-radius: 50%; }
+.news ul { list-style: none; padding: 0; margin: 18px auto 24px; max-width: 46rem; font-size: 1.15rem; }
+.news li { margin: 8px 0; }
+@media (max-width: 760px) { .medals { gap: 10px; } .medals img { width: 70px; height: 70px; } }

@@ -155,7 +155,7 @@ td {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 10px;
 }
 
@@ -226,3 +226,10 @@ summary {
   background: #140a04;
   color: #ffe100;
 }
+
+/* achievements */
+.feats img { width: 80px; height: 80px; border-radius: 50%; }
+.feats li .pro { background: #140a04; color: #ffe100; }
+
+/* very narrow phones */
+@media (max-width: 340px) { .lang-tip { font-size: .85rem; padding-left: 6px; padding-right: 6px; } }
