@@ -233,3 +233,4 @@ summary {
 
 /* very narrow phones */
 @media (max-width: 340px) { .lang-tip { font-size: .85rem; padding-left: 6px; padding-right: 6px; } }
+@media (max-width: 420px) { th, td { padding-left: 8px; padding-right: 8px; font-size: .92rem; overflow-wrap: anywhere; hyphens: auto; } th:not(:first-child), td:not(:first-child) { overflow-wrap: normal; } }
