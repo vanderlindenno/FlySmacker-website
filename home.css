@@ -212,6 +212,9 @@ footer { max-width: 1120px; margin: 0 auto; padding: 0 20px 36px; color: #c4a88a
 /* what is new */
 .news { padding-top: 48px; text-align: center; }
 .news h2 { color: var(--yellow); }
+.prize { display: block; width: min(340px, 82vw); height: auto; margin: 24px auto 20px; border-radius: 20px; box-shadow: 0 14px 34px rgba(0, 0, 0, .5); }
+.news .lead { font-size: 1.45rem; font-weight: 700; max-width: 40rem; margin: 0 auto 6px; }
+.news p + .medals, .medals { margin-top: 30px; }
 .medals { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 26px 0 8px; }
 .medals img { width: 96px; height: 96px; border-radius: 50%; }
 .news ul { list-style: none; padding: 0; margin: 18px auto 24px; max-width: 46rem; font-size: 1.15rem; }
