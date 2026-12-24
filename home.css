@@ -134,7 +134,7 @@ h1 { font-size: clamp(3.5rem, 9.4vw, 7.2rem); line-height: .95; transform: rotat
   scrollbar-color: var(--orange) transparent;
 }
 
-.reel img { flex: 0 0 auto; width: clamp(220px, 19.1vw, 223px); border-radius: 20px; scroll-snap-align: start; }
+.reel img { flex: 0 0 auto; width: clamp(220px, 21vw, 252px); border-radius: 20px; scroll-snap-align: start; }
 
 /* numbers */
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; padding-top: 44px; padding-bottom: 44px; }
