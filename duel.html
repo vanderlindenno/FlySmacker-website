@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You have been challenged! | FlySmacker</title>
+  <meta name="description" content="A friend challenges you in FlySmacker. Squash more flies and send your score back.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ff9a00">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flysmacker.app/duel">
+  <meta property="og:title" content="You have been challenged!">
+  <meta property="og:description" content="Squash more flies than your friend in FlySmacker.">
+  <meta property="og:image" content="https://flysmacker.app/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FlySmacker on two phones, with flies around them">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/home.css?v=11">
+  <link rel="stylesheet" href="/duel.css?v=2">
+</head>
+<body class="duel">
+<!-- The score of the friend stands behind the # in the address and never leaves the phone: duel.js reads it here. -->
+<header class="hero" id="hero">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" id="home" href="/"><img src="/img/icon.png" alt="" width="44" height="44">FlySmacker</a>
+    <div class="bar-links"><a class="bar-link" id="guide" href="/guide.html" data-t="guide">Game guide</a></div>
+  </nav>
+  <div class="wrap duel-in">
+    <h1 id="title">A friend challenges you!</h1>
+    <p class="beat" id="beat" hidden><b id="score"></b><span id="what"></span><span id="game"></span></p>
+    <p class="lead" data-t="lead">Can you do better? You need FlySmacker, the fly squashing game for Android. Free to play, no ads.</p>
+    <div class="cta">
+      <a class="btn get" id="get" href="https://play.google.com/store/apps/details?id=app.flysmacker.game" data-t="get">Get it on Google Play</a>
+      <span class="soon" id="ios" hidden data-t="ios">Sorry, there is no iPhone version. You need an Android phone.</span>
+      <a class="btn" id="have" hidden data-t="have">I already have the app</a>
+    </div>
+    <p class="follow"><span data-t="follow">Follow us:</span> <a href="https://www.instagram.com/fly.smacker/">Instagram</a> <a href="https://www.tiktok.com/@flysmacker">TikTok</a> <a href="https://www.facebook.com/profile.php?id=61597719188916">Facebook</a></p>
+    <p class="dare" id="dare" data-t="dare" role="status" data-lines="One down.|Two. They saw that.|Three. You are good at this.|Four. Now imagine 41.|Five! Save some for the game." data-more="{n} flies. You need the game." hidden>Go on. Tap a fly.</p>
+  </div>
+</header>
+
+<main class="wrap steps" aria-labelledby="how">
+  <h2 id="how" data-t="how">How to hit back</h2>
+  <ol>
+    <li><h3 data-t="h1">Get the game</h3><p data-t="s1">FlySmacker is free on Google Play.</p></li>
+    <li><h3 data-t="h2">Tap the link again</h3><p data-t="s2">Go back to the chat and tap the link once more. The challenge opens in the game.</p></li>
+    <li><h3 data-t="h3">Beat that score</h3><p data-t="s3">Same game, same level. Then send your own score back.</p></li>
+  </ol>
+</main>
+
+<footer>© 2026 Nordic Appworks • <a href="/privacy.html" hreflang="en" data-t="privacy">Privacy policy</a></footer>
+<script src="/duel.js?v=2"></script>
+<script src="/flies.js?v=4" defer></script>
+</body>
+</html>

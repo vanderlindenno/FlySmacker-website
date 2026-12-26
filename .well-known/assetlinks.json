@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.flysmacker.game",
+    "sha256_cert_fingerprints": ["E4:A5:1C:67:FA:92:C6:0B:CE:71:9A:C6:C3:2D:DA:BF:A4:C1:F3:1B:88:E6:21:54:0D:08:DF:D2:DF:4E:95:16"]
+  }
+}]
